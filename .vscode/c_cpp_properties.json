@@ -12,7 +12,7 @@
         "_UNICODE",
         "LOCAL"
       ],
-      "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+      "compilerPath": "g++",
       "cStandard": "c17",
       "cppStandard": "c++20",
       "intelliSenseMode": "windows-gcc-x64"

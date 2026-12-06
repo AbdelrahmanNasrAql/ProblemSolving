@@ -71,6 +71,9 @@ Adds a workspace-scoped C++ snippet with prefix **`cp`**:
 - **Debugger**: `GNU gdb (GDB) 18.1` (`mingw-w64-ucrt-x86_64-gdb`)
 - **User `PATH`**: `C:\msys64\ucrt64\bin` added to Windows User `PATH`
 
+> [!IMPORTANT]
+> **Portable Config Across Devices:** `.vscode/` (`settings.json`, `tasks.json`, `launch.json`, `c_cpp_properties.json`) uses `g++`, `gdb`, and `${workspaceFolder}` instead of hardcoded full paths. When cloning this repo onto **any new device**, you **must** make sure `g++` and `gdb` are installed and added to that machine's `PATH` (verify with `g++ --version` and `gdb --version`), otherwise building, CPH, IntelliSense, and `F5` debugging will fail.
+
 ---
 
 ## 4. Quick Workflow Guide

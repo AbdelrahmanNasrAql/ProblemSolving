@@ -4,7 +4,7 @@
     {
       "type": "shell",
       "label": "C/C++: g++ build active file",
-      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "command": "g++",
       "args": [
         "-fdiagnostics-color=always",
         "-std=c++20",
@@ -33,7 +33,7 @@
     {
       "type": "shell",
       "label": "C/C++: Build & Run active file",
-      "command": "C:/msys64/ucrt64/bin/g++.exe -fdiagnostics-color=always -std=c++20 -Wall -Wextra -Wshadow -Wno-sign-compare -g -DLOCAL \"${file}\" -o \"${fileDirname}\\${fileBasenameNoExtension}.exe\"; if ($LASTEXITCODE -eq 0) { & \"${fileDirname}\\${fileBasenameNoExtension}.exe\" }",
+      "command": "g++ -fdiagnostics-color=always -std=c++20 -Wall -Wextra -Wshadow -Wno-sign-compare -g -DLOCAL \"${file}\" -o \"${fileDirname}\\${fileBasenameNoExtension}.exe\"; if ($LASTEXITCODE -eq 0) { & \"${fileDirname}\\${fileBasenameNoExtension}.exe\" }",
       "options": {
         "cwd": "${fileDirname}"
       },

@@ -17,3 +17,15 @@ Structured C++ workspace for **Codeforces**, **VJudge**, and **LeetCode**, confi
   - `problems/codeforces/Plan-1_Easy-to-Hard/`
   - `problems/codeforces/Plan-2_By-Topic/`
   - `problems/leetcode/`
+
+## Cloning to a New Device
+
+This workspace uses portable commands (`g++`, `gdb`, `${workspaceFolder}`) with **no hardcoded paths** in `.vscode/`. Before running or debugging on a new machine:
+
+1. **Ensure `g++` and `gdb` are installed and in your `PATH`** (on Windows, install MSYS2 UCRT64 and add `C:\msys64\ucrt64\bin` to `PATH` — see [docs/SETUP.md](docs/SETUP.md)).
+2. Verify in a new terminal:
+   ```powershell
+   g++ --version
+   gdb --version
+   ```
+3. Install the VS Code extensions listed in [docs/SETUP.md](docs/SETUP.md).

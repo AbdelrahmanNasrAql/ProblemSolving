@@ -6,6 +6,16 @@ This folder (`training-plan/`) gives you two structured ways to train on **Codef
 2. **[GYMS_BY_TOPIC.md](GYMS_BY_TOPIC.md)** — Gyms grouped by **topic**, ordered from **easiest to hardest** inside each topic, with a short plan for every topic and every sheet.
 3. **[PROGRESS_TRACKER.md](PROGRESS_TRACKER.md)** — Checkable log for **both** plans + instructions on how to fill it out.
 4. **[VJUDGE_SETUP.md](VJUDGE_SETUP.md)** — How to host and run both plans inside a private **VJudge** group (`vjudge.net`).
+5. **[CHEATSHEET.md](CHEATSHEET.md)** — Constraints → Big-O table, WA/TLE/RE debugging checklist, and core C++20 templates.
+
+---
+
+## Start Here: Your First 7 Days
+
+1. **Day 1–3**: Open [Assiut Newcomers](https://codeforces.com/group/MWSDmqGsZm/contests) (**Sheet #1 & #2**). Save solutions in `problems/codeforces/Plan-1_Easy-to-Hard/Stage-0_Foundation/P1-S0-00_Assiut-Newcomers/`.
+2. **Day 4–5**: Finish **Sheet #3 & #4** (Arrays & Strings).
+3. **Day 6**: Create your first VJudge sheet (`102397` — Asu Coding Cup 4) using [VJUDGE_SETUP.md](VJUDGE_SETUP.md) and run a 2.5h session.
+4. **Day 7**: **Upsolve** 2 missed problems from `102397` (30-min rule) and log your results in [PROGRESS_TRACKER.md](PROGRESS_TRACKER.md).
 
 ---
 

@@ -9,6 +9,7 @@ Structured C++ workspace for **Codeforces**, **VJudge**, and **LeetCode**, confi
   - [Plan 2: Topic-by-Topic (`T01`–`T12`)](training-plan/GYMS_BY_TOPIC.md)
   - [Progress Tracker & Mistake Log](training-plan/PROGRESS_TRACKER.md)
   - [VJudge Setup & Sheet Configs](training-plan/VJUDGE_SETUP.md)
+  - [Complexity, Debugging & Templates Cheat Sheet](training-plan/CHEATSHEET.md)
 - **[docs/](docs/SETUP.md)** — Environment & tool guides:
   - [VS Code + MSYS2 C++ Setup](docs/SETUP.md)
   - [CPH Instructions](docs/CPH_INSTRUCTIONS.md)

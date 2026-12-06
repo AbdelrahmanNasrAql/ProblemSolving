@@ -1,0 +1,102 @@
+{
+  "workbench.colorTheme": "JetBrains Darcula Theme",
+  "editor.semanticHighlighting.enabled": true,
+  "editor.fontFamily": "'JetBrainsMono NFM', 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.inlayHints.enabled": "on",
+  "C_Cpp.inlayHints.autoDeclarationTypes.enabled": true,
+  "C_Cpp.inlayHints.parameterNames.enabled": true,
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.tabCompletion": "onlySnippets",
+  "editor.snippetSuggestions": "top",
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.compilerArgs": ["-std=c++20", "-Wall", "-Wextra", "-Wshadow", "-Wno-sign-compare", "-DLOCAL"],
+  "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: LLVM, IndentWidth: 4 }",
+  "cph.language.cpp.Command": "C:/msys64/ucrt64/bin/g++.exe",
+  "cph.language.cpp.Args": "-std=c++20 -Wall -Wextra -Wshadow -Wno-sign-compare -O2 -DLOCAL",
+  "cph.general.ignoreSTDERROR": true,
+  "leetcode.defaultLanguage": "cpp",
+  "leetcode.workspaceFolder": "c:\\Users\\dev03\\Desktop\\Learning\\Remote\\ProblemSolving\\problems\\leetcode",
+  "leetcode.filePath": {
+    "default": "${id}.${kebab-case-name}.${ext}"
+  },
+  "leetcode.showDescription": "In Webview",
+  "leetcode.editor.shortcuts": ["submit", "test"],
+  "leetcode.hint.setDefaultLanguage": false,
+  "leetcode.hint.commentDescription": false,
+  "leetcode.hint.commandShortcut": false,
+  "files.exclude": {
+    "**/*.exe": true,
+    "**/.cph": true,
+    "**/*.prob": true,
+    "**/.gitkeep": true
+  },
+  "editor.tokenColorCustomizations": {
+    "[JetBrains Darcula Theme]": {
+      "comments": "#808080",
+      "keywords": "#CC7832",
+      "numbers": "#6897BB",
+      "strings": "#6A8759",
+      "functions": "#FFC66D",
+      "types": "#A9B7C6",
+      "variables": "#A9B7C6",
+      "textMateRules": [
+        {
+          "scope": [
+            "keyword.control.directive.cpp",
+            "punctuation.definition.directive.cpp"
+          ],
+          "settings": { "foreground": "#BBB529" }
+        },
+        {
+          "scope": [
+            "string.quoted.other.lt-gt.include.cpp",
+            "punctuation.definition.string.begin.cpp",
+            "punctuation.definition.string.end.cpp"
+          ],
+          "settings": { "foreground": "#6A8759" }
+        },
+        {
+          "scope": [
+            "storage.type.built-in.cpp",
+            "storage.type.primitive.cpp",
+            "storage.modifier.cpp",
+            "keyword.operator.wordlike.cpp"
+          ],
+          "settings": { "foreground": "#CC7832" }
+        }
+      ]
+    }
+  },
+  "editor.semanticTokenColorCustomizations": {
+    "[JetBrains Darcula Theme]": {
+      "enabled": true,
+      "rules": {
+        "keyword:cpp": "#CC7832",
+        "controlKeyword:cpp": "#CC7832",
+        "modifier:cpp": "#CC7832",
+        "string:cpp": "#6A8759",
+        "number:cpp": "#6897BB",
+        "comment:cpp": "#808080",
+        "function:cpp": "#FFC66D",
+        "method:cpp": "#FFC66D",
+        "member:cpp": "#9876AA",
+        "property:cpp": "#9876AA",
+        "macro:cpp": "#908B25",
+        "namespace:cpp": "#A9B7C6",
+        "class:cpp": "#B5B6E3",
+        "struct:cpp": "#B5B6E3",
+        "enum:cpp": "#B5B6E3",
+        "enumMember:cpp": "#9876AA",
+        "typeParameter:cpp": "#20999D",
+        "variable:cpp": "#A9B7C6",
+        "parameter:cpp": "#A9B7C6",
+        "variable.defaultLibrary:cpp": "#9876AA",
+        "variable.readonly:cpp": "#9876AA",
+        "operator:cpp": "#A9B7C6",
+        "punctuation:cpp": "#A9B7C6"
+      }
+    }
+  }
+}

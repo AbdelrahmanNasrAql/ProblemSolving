@@ -1,0 +1,13 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.o
+*.obj
+
+# CPH test case cache
+.cph/
+*.prob
+
+# OS & temp files
+Thumbs.db
+.DS_Store
